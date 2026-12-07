@@ -1,0 +1,9 @@
+{
+  "network": "devnet",
+  "mintAddress": "FymeVCs2Twqi6mkQXxkj8hMuM3tzPiqfaxSqSDrNKWfc",
+  "minterAddress": "AaPWTLRtiDp7r2MjTd4zTVnknK4jHQmYk1embJ3cHeJ6",
+  "initialOwnerAddress": "AaPWTLRtiDp7r2MjTd4zTVnknK4jHQmYk1embJ3cHeJ6",
+  "metadataUri": "https://gateway.pinata.cloud/ipfs/bafkreidklsxlopwxw3zukj4anctemrdwj63xv7siw4stgv6voboboidc6u",
+  "mintTransaction": "2yPokiNYBiH4U7HYDNJB97MUAvxznGNKBMTaftBD5WgL2ehuE1xRoK9GP6UfrfpUSwuv52kSta9GpCYSdRSszeAV",
+  "mintedAt": "2026-12-07T13:35:43.082Z"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "42 Constellation",
+  "symbol": "42ART",
+  "description": "The number 42 drawn as a constellation in a night sky. A one-of-one artwork made for the 42 TokenizeArt project. It has no monetary value and exists only on Solana devnet.",
+  "artist": "eel-moun",
+  "image": "https://gateway.pinata.cloud/ipfs/bafybeifhmpv57whahbu7677vmhgbhwaqzcv7k5q2m7iiyjbaezwj3sgzd4",
+  "attributes": [
+    {
+      "trait_type": "Artist",
+      "value": "eel-moun"
+    },
+    {
+      "trait_type": "Number",
+      "value": "42"
+    }
+  ],
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://gateway.pinata.cloud/ipfs/bafybeifhmpv57whahbu7677vmhgbhwaqzcv7k5q2m7iiyjbaezwj3sgzd4",
+        "type": "image/png"
+      }
+    ]
+  }
+}
