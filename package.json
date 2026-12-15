@@ -1,0 +1,19 @@
+{
+  "name": "tokenizeart-42",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "tsx deployment/deploy.ts",
+    "mint": "tsx mint/mint.ts",
+    "owner-of": "tsx mint/owner-of.ts"
+  },
+  "dependencies": {
+    "@solana/spl-token": "0.4.15",
+    "@solana/spl-token-metadata": "0.1.6",
+    "@solana/web3.js": "1.99.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "tsx": "4.23.15"
+  }
+}

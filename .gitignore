@@ -1,15 +1,5 @@
-# Secrets: never commit a keypair or an env file.
-*.keypair.json
-*-keypair.json
+# Secrets: never commit a keypair
+*keypair*.json
 id.json
-.env
-keys/
 
-# Dependencies and build output
 node_modules/
-dist/
-
-# Local validator data
-test-ledger/
-
-.DS_Store
